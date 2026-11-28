@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" fill="none" stroke="#2C4663" stroke-width="1.2" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <path id="c" d="M400 60C560 40 720 150 740 320C760 500 690 640 520 700C350 760 180 700 110 560C40 420 80 250 200 150C260 100 330 75 400 60Z"/>
+  </defs>
+  <use href="#c" transform="translate(400 400) scale(1) translate(-400 -400)"/>
+  <use href="#c" transform="translate(400 400) scale(.84) translate(-400 -400)"/>
+  <use href="#c" transform="translate(400 400) scale(.68) translate(-400 -400)"/>
+  <use href="#c" transform="translate(400 400) scale(.52) translate(-400 -400)"/>
+  <use href="#c" transform="translate(400 400) scale(.36) translate(-400 -400)"/>
+  <use href="#c" transform="translate(400 400) scale(.2) translate(-400 -400)"/>
+</svg>
